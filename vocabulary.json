@@ -1,31 +1,53 @@
-[
-  {
-    "word":"sustainable",
-    "level":"B1",
-    "meaning":"bền vững",
-    "ipa":"/səˈsteɪ.nə.bəl/",
-    "collocation":"sustainable development",
-    "synonym":"eco-friendly",
-    "example":"We need sustainable solutions."
-  },
+const vocabulary = [
 
-  {
-    "word":"innovative",
-    "level":"B2",
-    "meaning":"sáng tạo",
-    "ipa":"/ˈɪnəveɪtɪv/",
-    "collocation":"innovative idea",
-    "synonym":"creative",
-    "example":"The company launched an innovative product."
-  },
+{
+word:"sustainable",
+level:"B1",
+meaning:"bền vững",
+ipa:"/səˈsteɪ.nə.bəl/",
+synonym:"eco-friendly",
+collocation:"sustainable development",
+example:"We need sustainable solutions."
+},
 
-  {
-    "word":"ubiquitous",
-    "level":"C1",
-    "meaning":"có mặt khắp nơi",
-    "ipa":"/juːˈbɪkwɪtəs/",
-    "collocation":"ubiquitous technology",
-    "synonym":"widespread",
-    "example":"Smartphones are ubiquitous nowadays."
-  }
-]
+{
+word:"innovative",
+level:"B2",
+meaning:"sáng tạo",
+ipa:"/ˈɪnəveɪtɪv/",
+synonym:"creative",
+collocation:"innovative idea",
+example:"The company launched an innovative product."
+},
+
+{
+word:"crucial",
+level:"B2",
+meaning:"cực kỳ quan trọng",
+ipa:"/ˈkruːʃəl/",
+synonym:"essential",
+collocation:"crucial role",
+example:"Education plays a crucial role."
+},
+
+{
+word:"significant",
+level:"B1",
+meaning:"đáng kể",
+ipa:"/sɪɡˈnɪfɪkənt/",
+synonym:"important",
+collocation:"significant change",
+example:"There has been a significant increase."
+},
+
+{
+word:"maintain",
+level:"B1",
+meaning:"duy trì",
+ipa:"/meɪnˈteɪn/",
+synonym:"preserve",
+collocation:"maintain quality",
+example:"We must maintain high standards."
+}
+
+];
