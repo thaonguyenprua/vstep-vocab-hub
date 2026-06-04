@@ -1,0 +1,31 @@
+[
+  {
+    "word":"sustainable",
+    "level":"B1",
+    "meaning":"bền vững",
+    "ipa":"/səˈsteɪ.nə.bəl/",
+    "collocation":"sustainable development",
+    "synonym":"eco-friendly",
+    "example":"We need sustainable solutions."
+  },
+
+  {
+    "word":"innovative",
+    "level":"B2",
+    "meaning":"sáng tạo",
+    "ipa":"/ˈɪnəveɪtɪv/",
+    "collocation":"innovative idea",
+    "synonym":"creative",
+    "example":"The company launched an innovative product."
+  },
+
+  {
+    "word":"ubiquitous",
+    "level":"C1",
+    "meaning":"có mặt khắp nơi",
+    "ipa":"/juːˈbɪkwɪtəs/",
+    "collocation":"ubiquitous technology",
+    "synonym":"widespread",
+    "example":"Smartphones are ubiquitous nowadays."
+  }
+]
